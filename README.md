@@ -4,10 +4,12 @@ An interactive English–Vietnamese mathematics glossary that helps students lea
 
 ## Project Links
 - **Live Demo:[English–Vietnamese Mathematics Dictionary](https://greenbleen73.github.io/math-dictionary/)**
+- 
 - **Source Code:[View GitHub Repository](https://github.com/greenbleen73/math-dictionary)**
 
 ## Project Structure
 **index.html** – Main website containing the HTML, CSS, and JavaScript source code.
+
 **README.md** – Project introduction, documentation, and member information.
 
 ## Members
