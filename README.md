@@ -24,7 +24,7 @@ An interactive English–Vietnamese mathematics glossary that helps students lea
 |  6  | Triệu Long Quân        |   52.01.101.107   | 52.01.SPTOAN.SN |
 |  7  | Nguyễn Ngọc Anh Thư    |   52.01.101.117   | 52.01.SPTOAN.SN |
 |  8  | Phạm Gia Ngọc Linh     |   52.01.101.075   | 52.01.SPTOAN.SN |
-|  9  | Hoa Ngọc Bảo Ngân      |   52.01.101.088   | 52.01.SPTOAN.SN |
+|  9  | Hoa Ngọc Bảo Ngân      |   52.01.101.082   | 52.01.SPTOAN.SN |
 |  10 | Lê Hồ Ngọc Hải         |   52.01.101.030   | 52.01.SPTOAN.SN |
 |  11 | Chung Ngọc Bích        |   52.01.101.011   | 52.01.SPTOAN.SN |
 
