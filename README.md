@@ -1,5 +1,5 @@
 # math-dictionary
-English–Vietnamese Mathematics Dictionary\\## 👥 Members
+English–Vietnamese Mathematics Dictionary\\## Members
 
 | No. | Full Name              | Student ID (MSSV) |      Class      |
 | :-: | ---------------------- | :---------------: | :-------------: |
