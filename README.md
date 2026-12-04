@@ -3,12 +3,14 @@
 An interactive English–Vietnamese mathematics glossary that helps students learn and explore mathematical terminology.
 
 ## Project Links
-
 - **Live Demo:[English–Vietnamese Mathematics Dictionary](https://greenbleen73.github.io/math-dictionary/)**
 - **Source Code:[View GitHub Repository](https://github.com/greenbleen73/math-dictionary)**
 
-\## Members
+## Project Structure
+**index.html** – Main website containing the HTML, CSS, and JavaScript source code.
+**README.md** – Project introduction, documentation, and member information.
 
+## Members
 | No. | Full Name              | Student ID (MSSV) |      Class      |
 | :-: | ---------------------- | :---------------: | :-------------: |
 |  1  | Trần Minh Hiển         |   52.01.101.037   | 52.01.SPTOAN.SN |
